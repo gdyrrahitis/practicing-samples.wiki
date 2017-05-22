@@ -5,10 +5,10 @@ Documentation includes some words on the algorithm, design pattern, etc. in orde
 
 Wiki is divided into the following sections
 
-* Algorithms
-* Data structures
-* Design patterns
-* Sorting algorithms
-* Web API
+* [Algorithms](https://github.com/gdyrrahitis/practicing-samples/wiki/Algorithms)
+* [Data structures](https://github.com/gdyrrahitis/practicing-samples/wiki/Data-structures)
+* [Design patterns](https://github.com/gdyrrahitis/practicing-samples/wiki/Design-patterns)
+* [Sorting algorithms](https://github.com/gdyrrahitis/practicing-samples/wiki/Sorting-algorithms)
+* [Web API](https://github.com/gdyrrahitis/practicing-samples/wiki/Web-API)
 
 This list is not definite, it may grow over time to include additional samples.
