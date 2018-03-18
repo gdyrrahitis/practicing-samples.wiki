@@ -17,6 +17,8 @@
 * Iterator
 * Mediator
 * State
+* Interpreter
+* Template Method
 
 ## Structural
 * [Adapter](https://github.com/gdyrrahitis/practicing-samples/blob/master/Patterns.Adapter/README.md)
